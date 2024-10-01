@@ -15,6 +15,3 @@ The stack for this project will consist of VueJS for front-end pages, ExpressJS 
 
 ## MySQL
 - [Documentation](https://dev.mysql.com/doc/)
-
-## AWS
-- 
